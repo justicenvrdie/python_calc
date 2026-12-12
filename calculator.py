@@ -23,5 +23,5 @@ class Calculator:
         """
         # БАГ ДЛЯ СТУДЕНТОВ: Вместо исключения возвращает 0
         if b == 0:
-            raise ValueError("Делить на ноль нельзя")
+            return 0.0 
         return a / b
